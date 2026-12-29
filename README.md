@@ -27,3 +27,7 @@ python article10/fem1d.py
 ```
 
 どのファイルも単独で動き、記事に載せたおもな数値を表示します。`fem1d.py` は、実行したフォルダに図 `fem1d_result.png` も保存します。
+
+## ライセンス
+
+このリポジトリのコードは [MIT License](LICENSE) で公開しています。note の記事の本文と図は対象外です。
