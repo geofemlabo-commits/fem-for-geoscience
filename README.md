@@ -19,7 +19,7 @@ note の連載「[地球科学のためのFEM入門](https://note.com/geofemlab/
 
 ## 動かし方
 
-Python と、NumPy・SciPy・Matplotlib が必要です。Python 3.12 で動作を確認しています。
+Python 3.12 以上と、NumPy・SciPy・Matplotlib が必要です。`requirements.txt` には、動作を確認したバージョンを指定しています（Python 3.12 と 3.15 で確認）。
 
 ```
 pip install -r requirements.txt
