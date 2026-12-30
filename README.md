@@ -16,6 +16,7 @@ note の連載「[地球科学のためのFEM入門](https://note.com/geofemlab/
 | 第15回 | [fem1d_heat_time.py](article15/fem1d_heat_time.py) | 地温の季節変化（非定常熱伝導） | [前編](https://note.com/geofemlab/n/n905922ae0f2d)・[後編](https://note.com/geofemlab/n/n7bbdec47196c) |
 | 第16回 前編 | [fem1d_picard.py](article16/fem1d_picard.py) | 温度で変わる熱伝導率（ピカール反復） | [前編](https://note.com/geofemlab/n/n5046ac24b397) |
 | 第16回 後編 | [fem1d_nonlinear.py](article16/fem1d_nonlinear.py) | 同じ問題をニュートン法で解く | [後編](https://note.com/geofemlab/n/nd05c952d5d87) |
+| 第17回 | [fem1d_flexure.py](article17/fem1d_flexure.py) | 火山の重みによるプレートのたわみ（エルミート要素） | [前編](https://note.com/geofemlab/n/n0e5d3e42b84a)・[後編](https://note.com/geofemlab/n/n162bc2772bfb) |
 
 ## 動かし方
 
