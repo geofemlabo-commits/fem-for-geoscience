@@ -19,6 +19,7 @@ note の連載「[地球科学のためのFEM入門](https://note.com/geofemlab/
 | 第17回 | [fem1d_flexure.py](article17/fem1d_flexure.py) | 火山の重みによるプレートのたわみ（エルミート要素） | [前編](https://note.com/geofemlab/n/n0e5d3e42b84a)・[後編](https://note.com/geofemlab/n/n162bc2772bfb) |
 | 第18回 | [fem1d_consolidation.py](article18/fem1d_consolidation.py) | 粘土の圧密による地盤沈下（後退オイラー法とクランク・ニコルソン法） | [前編](https://note.com/geofemlab/n/n30247d89e5a8)・[後編](https://note.com/geofemlab/n/n300af9847e7a) |
 | 第19回 | [fem1d_sh_wave.py](article19/fem1d_sh_wave.py) | やわらかい地盤の地震の揺れ（S波の波動方程式と粘性境界） | [前編](https://note.com/geofemlab/n/n9f7caa0fef0e)・[後編](https://note.com/geofemlab/n/n8e5c0ae1b888) |
+| 第20回 | [fem2d_element.py](article20/fem2d_element.py) | 2次元の四角形要素1個の行列（定常熱伝導） | [記事](https://note.com/geofemlab/n/n092c68c17976) |
 
 ## 動かし方
 
